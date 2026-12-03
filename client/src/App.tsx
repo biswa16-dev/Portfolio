@@ -116,9 +116,9 @@ function App() {
 
   const filteredProjects = projects.filter(project => {
     if (activeProjectFilter === 'All') return true;
+    if (activeProjectFilter === 'AI / ML' && project.title === 'Kryon') return true;
     if (activeProjectFilter === 'MERN Stack' && project.title === 'EmoSync') return true;
     if (activeProjectFilter === 'Full Stack' && project.title === 'StockSense') return true;
-    if (activeProjectFilter === 'Web' && project.title === 'Truvix') return true;
     return false;
   });
 
@@ -590,7 +590,7 @@ function App() {
             <p className="text-muted text-lg mb-12">Things I've built, broken, learned from, and shipped.</p>
 
             <div className="flex gap-4 mb-8 overflow-x-auto pb-4 scrollbar-hide">
-              {['All', 'MERN Stack', 'Full Stack', 'Web'].map((filter) => (
+              {['All', 'AI / ML', 'MERN Stack', 'Full Stack'].map((filter) => (
                 <button 
                   key={filter} 
                   onClick={() => setActiveProjectFilter(filter)}

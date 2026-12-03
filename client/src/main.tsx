@@ -11,13 +11,13 @@ createRoot(document.getElementById('root')!).render(
 export const projects = [
   {
     id: '1',
-    title: 'EmoSync',
-    description: 'A high-fidelity IoT biometric telemetry platform and medical data visualization dashboard with real-time analytics.',
-    technologies: ['React', 'Node.js', 'Socket.io', 'MongoDB', 'Tailwind CSS', 'ESP32'],
-    image: '/cover.png',
+    title: 'Kryon',
+    description: 'An academic regulations RAG assistant providing verified answers for attendance, exams, and course syllabi, grounded strictly in official university documents.',
+    technologies: ['Python', 'FastAPI', 'PyTorch', 'FAISS', 'Hugging Face', 'NumPy'],
+    image: '/kryon_cover.jpg',
     featured: true,
-    github: 'https://github.com/biswa16-dev/EmoSync',
-    live: 'https://emo-sync-mu.vercel.app'
+    github: 'https://github.com/biswa16-dev/Kryon',
+    live: 'https://kryon-rag.web.app/'
   },
   {
     id: '2',
@@ -30,11 +30,11 @@ export const projects = [
   },
   {
     id: '3',
-    title: 'Truvix',
-    description: 'Decentralized News Verification Portal.',
-    technologies: ['JavaScript', 'Node.js', 'HTML', 'Vanilla CSS'],
-    image: '/truvix_cover.png',
-    github: 'https://github.com/biswa16-dev/Truvix',
-    live: 'https://truvix-pi.vercel.app/'
+    title: 'EmoSync',
+    description: 'A high-fidelity IoT biometric telemetry platform and medical data visualization dashboard with real-time analytics.',
+    technologies: ['React', 'Node.js', 'Socket.io', 'MongoDB', 'Tailwind CSS', 'ESP32'],
+    image: '/cover.png',
+    github: 'https://github.com/biswa16-dev/EmoSync',
+    live: 'https://emo-sync-mu.vercel.app'
   }
 ];
