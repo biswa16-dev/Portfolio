@@ -12,8 +12,8 @@ export const projects = [
   {
     id: '1',
     title: 'Kryon',
-    description: 'A citation-backed academic AI platform combining hybrid search, confidence gating, and quantized LLM inference for hallucination-free policy answers.',
-    technologies: ['Python', 'FastAPI', 'FAISS', 'BM25', 'PyTorch', 'LoRA', 'CTranslate2', 'Hugging Face'],
+    description: 'Citation-backed RAG assistant for university policies and syllabi powered by hybrid FAISS + BM25 search, cross-encoder re-ranking, refusal guardrails, and LoRA fine-tuned Flan-T5.',
+    technologies: ['Python', 'FastAPI', 'FAISS', 'PyTorch', 'Hugging Face'],
     image: '/kryon.png',
     featured: true,
     github: 'https://github.com/biswa16-dev/Kryon',
