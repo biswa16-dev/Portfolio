@@ -12,9 +12,9 @@ export const projects = [
   {
     id: '1',
     title: 'Kryon',
-    description: 'An academic regulations RAG assistant providing verified answers for attendance, exams, and course syllabi, grounded strictly in official university documents.',
-    technologies: ['Python', 'FastAPI', 'PyTorch', 'FAISS', 'Hugging Face', 'NumPy'],
-    image: '/kryon_cover.jpg',
+    description: 'A citation-backed academic AI platform combining hybrid search, confidence gating, and quantized LLM inference for hallucination-free policy answers.',
+    technologies: ['Python', 'FastAPI', 'FAISS', 'BM25', 'PyTorch', 'LoRA', 'CTranslate2', 'Hugging Face'],
+    image: '/kryon.png',
     featured: true,
     github: 'https://github.com/biswa16-dev/Kryon',
     live: 'https://kryon-rag.web.app/'
