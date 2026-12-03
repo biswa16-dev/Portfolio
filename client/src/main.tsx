@@ -36,5 +36,14 @@ export const projects = [
     image: '/cover.png',
     github: 'https://github.com/biswa16-dev/EmoSync',
     live: 'https://emo-sync-mu.vercel.app'
+  },
+  {
+    id: '4',
+    title: 'Truvix',
+    description: 'Decentralized News Verification Portal.',
+    technologies: ['JavaScript', 'Node.js', 'HTML', 'Vanilla CSS'],
+    image: '/truvix_cover.png',
+    github: 'https://github.com/biswa16-dev/Truvix',
+    live: 'https://truvix-pi.vercel.app/'
   }
 ];
