@@ -11,7 +11,7 @@ const statsData = [
 
 const rolesData = [
   { text: "Full-Stack Developer", icon: "fa-solid fa-code" },
-  { text: "AI/Machine Learning", icon: "fa-solid fa-brain" },
+  { text: "AI Developer", icon: "fa-solid fa-brain" },
   { text: "MERN Stack Developer", icon: "fa-brands fa-react" }
 ];
 
