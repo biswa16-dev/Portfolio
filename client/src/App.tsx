@@ -497,7 +497,7 @@ function App() {
                 { name: 'Python', imgUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg', category: 'AI / ML' },
                 { name: 'PyTorch', imgUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg', category: 'AI / ML' },
                 { name: 'Hugging Face', imgUrl: 'https://huggingface.co/front/assets/huggingface_logo-noborder.svg', category: 'AI / ML' },
-                { name: 'Ollama', imgUrl: 'https://cdn.simpleicons.org/ollama/white', category: 'AI / ML' },
+                { name: 'Ollama', imgUrl: 'https://cdn.simpleicons.org/ollama', category: 'AI / ML', extraClasses: 'bg-white rounded-full p-[3px]' },
                 { name: 'Docker', imgUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg', category: 'DevOps', extraClasses: 'scale-[1.25]' },
                 { name: 'Google Cloud', imgUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg', category: 'Cloud' },
                 { name: 'GitHub Actions', imgUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg', category: 'CI / CD' },
