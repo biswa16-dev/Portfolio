@@ -30,6 +30,15 @@ export const projects = [
   },
   {
     id: '3',
+    title: 'Arrivo',
+    description: 'Real-time intra-campus shuttle radar and transit platform featuring live GPS tracking, stop crowd signals, bunching detection, and transparent gate fares.',
+    technologies: ['Next.js', 'React', 'TypeScript', 'MongoDB', 'Mongoose', 'Tailwind CSS', 'SSE'],
+    image: '/arrivo.jpg',
+    github: 'https://github.com/biswa16-dev/Arrivo',
+    live: 'https://arrivo-amber.vercel.app'
+  },
+  {
+    id: '4',
     title: 'EmoSync',
     description: 'A high-fidelity IoT biometric telemetry platform and medical data visualization dashboard with real-time analytics.',
     technologies: ['React', 'Node.js', 'Socket.io', 'MongoDB', 'Tailwind CSS', 'ESP32'],
@@ -38,7 +47,7 @@ export const projects = [
     live: 'https://emo-sync-mu.vercel.app'
   },
   {
-    id: '4',
+    id: '5',
     title: 'Truvix',
     description: 'Decentralized News Verification Portal.',
     technologies: ['JavaScript', 'Node.js', 'HTML', 'Vanilla CSS'],
