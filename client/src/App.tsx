@@ -626,9 +626,9 @@ function App() {
                   <div className="p-8">
                     <h3 className="text-2xl font-medium text-white mb-3">{project.title}</h3>
                     <p className="text-muted leading-relaxed mb-6">{project.description}</p>
-                    <div className="flex flex-wrap gap-2 mb-8">
+                    <div className="flex flex-wrap gap-1.5 mb-8">
                       {project.technologies.map(tech => (
-                        <span key={tech} className="px-3 py-1 rounded-md bg-white/5 border border-white/10 text-xs text-white/80">
+                        <span key={tech} className="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs text-white/80">
                           {tech}
                         </span>
                       ))}
