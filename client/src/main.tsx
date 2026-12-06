@@ -32,10 +32,10 @@ export const projects = [
     id: '3',
     title: 'Arrivo',
     description: 'Real-time intra-campus shuttle radar and transit platform featuring live GPS tracking, stop crowd signals, bunching detection, and transparent gate fares.',
-    technologies: ['Next.js', 'React', 'TypeScript', 'MongoDB', 'Mongoose', 'Tailwind CSS', 'SSE'],
+    technologies: ['Next.js', 'React', 'TypeScript', 'MongoDB', 'Tailwind CSS'],
     image: '/arrivo.jpg',
     github: 'https://github.com/biswa16-dev/Arrivo',
-    live: 'https://arrivo-amber.vercel.app'
+    live: 'https://arrivo-amber.vercel.app/'
   },
   {
     id: '4',
