@@ -196,6 +196,14 @@ function App() {
   }, []);
 
   useEffect(() => {
+    projects.forEach((project) => {
+      const img = new Image();
+      img.decoding = 'async';
+      img.src = project.image;
+    });
+  }, []);
+
+  useEffect(() => {
     const interval = setInterval(() => {
       setActiveRole((prev) => (prev + 1) % rolesData.length);
     }, 3000);
@@ -606,9 +614,9 @@ function App() {
             <div className="grid md:grid-cols-2 gap-8">
               {filteredProjects.map((project) => (
                 <div key={project.id} className={`group relative rounded-3xl overflow-hidden border border-white/10 bg-black/50 hover:border-white/30 transition-all duration-500 ${(project.featured && activeProjectFilter === 'All') ? 'md:col-span-2' : ''}`}>
-                  <div className="relative w-full overflow-hidden">
+                  <div className="relative w-full aspect-[1.96/1] overflow-hidden bg-black/40">
                     <div className="absolute inset-0 bg-black/15 group-hover:bg-transparent transition-colors z-10 pointer-events-none"></div>
-                    <img src={project.image} alt={project.title} className="w-full h-auto block object-contain transition-transform duration-700 group-hover:scale-105" />
+                    <img src={project.image} alt={project.title} loading="eager" decoding="async" className="w-full h-full block object-contain transition-transform duration-700 group-hover:scale-105" />
                     {(project.featured && activeProjectFilter === 'All') && (
                       <div className="absolute top-4 left-4 sm:top-6 sm:left-6 z-20 px-3 py-1 bg-black/60 backdrop-blur-md rounded-full border border-white/20 text-xs text-white uppercase tracking-wider font-medium">
                         Featured Project
