@@ -1,0 +1,52 @@
+# Biswajit Nayak
+
+> Full-Stack Developer, AI / Machine Learning Engineer, and MERN Stack Developer crafting intelligent, production-grade systems and elegant digital experiences.
+
+## About
+
+- **Name:** Biswajit Nayak
+- **Headline:** Crafting elegant digital experiences where complex logic meets seamless interaction.
+- **Focus:** Full-stack web engineering, AI/RAG systems, real-time telemetry, cloud deployment, and open-source software.
+- **Education:** B.Tech Computer Science (Specialization: AI / ML) at Lovely Professional University (2025 — 2029, In Progress).
+- **Currently Exploring:** AI Engineering, Cloud Computing, Open Source, System Design.
+- **Location:** Available for Remote Work.
+
+## Featured & Key Projects
+
+- [Kryon](https://kryon-rag.web.app/): Featured Project — Citation-backed RAG assistant for university policies and syllabi powered by hybrid FAISS + BM25 search, cross-encoder re-ranking, refusal guardrails, and LoRA fine-tuned Flan-T5. Stack: Python, FastAPI, FAISS, PyTorch, Hugging Face. Source: https://github.com/biswa16-dev/Kryon
+- [StockSense](https://stocksenseims.web.app/): Immersive Inventory Management System with glassmorphism UI, real-time analytics, and stock operations. Stack: React, TypeScript, Node.js, PostgreSQL, Prisma, Tailwind CSS, Socket.io, Firebase. Source: https://github.com/biswa16-dev/StockSense
+- [Arrivo](https://arrivo-amber.vercel.app/): Real-time intra-campus shuttle radar and transit platform featuring live GPS tracking, stop crowd signals, bunching detection, and transparent gate fares. Stack: Next.js, React, TypeScript, MongoDB, Tailwind CSS. Source: https://github.com/biswa16-dev/Arrivo
+- [EmoSync](https://emo-sync-mu.vercel.app): High-fidelity IoT biometric telemetry platform and medical data visualization dashboard with real-time analytics. Stack: React, Node.js, Socket.io, MongoDB, Tailwind CSS, ESP32. Source: https://github.com/biswa16-dev/EmoSync
+- [Truvix](https://truvix-pi.vercel.app/): Decentralized News Verification Portal. Stack: JavaScript, Node.js, HTML, Vanilla CSS. Source: https://github.com/biswa16-dev/Truvix
+
+## Technical Arsenal
+
+- **AI / ML & Backend APIs:** Python, PyTorch, Hugging Face, Ollama, FastAPI
+- **Full-Stack Web:** React, Next.js, TypeScript, Tailwind CSS, Node.js
+- **Frameworks & Databases:** Express.js, Firebase, PostgreSQL, MongoDB, MySQL
+- **Cloud, DevOps & Tooling:** Docker, Google Cloud, GitHub Actions, Git, GitHub
+
+## Experience & Hackathons
+
+- **Open Source Contributor — GirlScript Summer of Code (May 2026 - Aug 2026):** Contributed features and bug fixes across open-source repositories; ranked 1,456 globally among 47,951 participants (Top 4%).
+- **Adobe University Hackathon (August 2026):** Collaborated in an intensive hackathon building technical solutions under tight deadlines.
+- **Solution Challenge 2026 — Google for Developers (July 2026):** Built an AI-integrated prototype powered by Hack2Skill.
+- **Code-A-Haunt 3.0 — Coding Blocks (March 2026):** National-level inter-university 24-hour hackathon; Top 15 teams across 30+ universities.
+- **INFERNOVERSE 24 Hour Hackathon — GeeksforGeeks & HiDevs (November 2025):** Built a functional product in 24 hours.
+
+## Pages & Resources
+
+- [Portfolio Home](https://biswajitnayak1701.web.app/): Main portfolio overview, skills, coding profiles, project workspace, and contact form.
+- [Home](https://biswajitnayak1701.web.app/home): Portfolio home route.
+- [About](https://biswajitnayak1701.web.app/about): Background, education, and focus areas.
+- [Services](https://biswajitnayak1701.web.app/services): Engineering capabilities and collaboration areas.
+- [Blog](https://biswajitnayak1701.web.app/blog): Technical notes and updates.
+- [Resume (PDF)](https://biswajitnayak1701.web.app/professional%20CV.pdf): Downloadable CV.
+- [Sitemap XML](https://biswajitnayak1701.web.app/sitemap.xml): XML sitemap for search engines.
+
+## Contact & Profiles
+
+- **Email:** biswa.bn2436@gmail.com
+- **GitHub:** https://github.com/biswa16-dev
+- **LinkedIn:** https://www.linkedin.com/in/nayak08/
+- **LeetCode:** https://leetcode.com/u/biswa_17/
