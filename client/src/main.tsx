@@ -21,6 +21,15 @@ export const projects = [
   },
   {
     id: '2',
+    title: 'Veridex',
+    description: 'Multimodal intelligence & verification platform turning unstructured text, voice, images, and URLs into Search-grounded claim checks, risk alerts, and structured action plans via Google Gemini and FastAPI.',
+    technologies: ['Google Gemini', 'Python', 'FastAPI', 'React', 'TypeScript'],
+    image: '/veridex.jpg',
+    github: 'https://github.com/biswa16-dev/Veridex',
+    live: 'https://veridexgemini.web.app/'
+  },
+  {
+    id: '3',
     title: 'StockSense',
     description: 'An immersive Inventory Management System with a beautiful glassmorphism UI, real-time analytics, and seamless stock operations.',
     technologies: ['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Prisma', 'Tailwind CSS', 'Socket.io', 'Firebase'],
@@ -29,7 +38,7 @@ export const projects = [
     live: 'https://stocksenseims.web.app/'
   },
   {
-    id: '3',
+    id: '4',
     title: 'Arrivo',
     description: 'Real-time intra-campus shuttle radar and transit platform featuring live GPS tracking, stop crowd signals, bunching detection, and transparent gate fares.',
     technologies: ['Next.js', 'React', 'TypeScript', 'MongoDB', 'Tailwind CSS'],
@@ -38,7 +47,7 @@ export const projects = [
     live: 'https://arrivo-amber.vercel.app/'
   },
   {
-    id: '4',
+    id: '5',
     title: 'EmoSync',
     description: 'A high-fidelity IoT biometric telemetry platform and medical data visualization dashboard with real-time analytics.',
     technologies: ['React', 'Node.js', 'Socket.io', 'MongoDB', 'Tailwind CSS', 'ESP32'],
@@ -47,7 +56,7 @@ export const projects = [
     live: 'https://emo-sync-mu.vercel.app'
   },
   {
-    id: '5',
+    id: '6',
     title: 'Truvix',
     description: 'Decentralized News Verification Portal.',
     technologies: ['JavaScript', 'Node.js', 'HTML', 'Vanilla CSS'],

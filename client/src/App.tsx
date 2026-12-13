@@ -115,8 +115,8 @@ function App() {
   };
 
   const filteredProjects = projects.filter(project => {
-    if (activeProjectFilter === 'All') return project.title !== 'Truvix' && project.title !== 'Arrivo';
-    if (activeProjectFilter === 'AI / ML' && project.title === 'Kryon') return true;
+    if (activeProjectFilter === 'All') return project.title !== 'Truvix' && project.title !== 'Arrivo' && project.title !== 'Veridex';
+    if (activeProjectFilter === 'AI / ML' && (project.title === 'Kryon' || project.title === 'Veridex')) return true;
     if (activeProjectFilter === 'MERN Stack' && project.title === 'EmoSync') return true;
     if (activeProjectFilter === 'Full Stack' && (project.title === 'StockSense' || project.title === 'Arrivo')) return true;
     if (activeProjectFilter === 'Web' && project.title === 'Truvix') return true;
