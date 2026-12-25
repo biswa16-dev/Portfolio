@@ -782,7 +782,7 @@ function App() {
                         <div className="space-y-6">
                           <div>
                             <ul className="space-y-2 text-[#d0d0d0] list-disc list-inside text-sm sm:text-base">
-                              <li>Built and deployed a working AI prototype using Google Antigravity during a one-day Build with AI vibe-coding hackathon.</li>
+                              <li>Built and deployed a working AI prototype during a one-day Build with AI vibe-coding hackathon.</li>
                               <li>Competed at LPU, Jalandhar in a challenge organized with Google for Developers, Hack2Skill, and MacBease.</li>
                             </ul>
                           </div>
