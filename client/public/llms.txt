@@ -30,6 +30,7 @@
 ## Experience & Hackathons
 
 - **Open Source Contributor — GirlScript Summer of Code (May 2026 - Aug 2026):** Contributed features and bug fixes across open-source repositories; ranked 1,456 globally among 47,951 participants (Top 4%).
+- **PromptWars x MacBease — Google for Developers & MacBease (December 2026):** Built and deployed a working AI prototype in a one-day Build with AI hackathon; ranked 11 overall.
 - **Adobe University Hackathon (August 2026):** Collaborated in an intensive hackathon building technical solutions under tight deadlines.
 - **Solution Challenge 2026 — Google for Developers (July 2026):** Built an AI-integrated prototype powered by Hack2Skill.
 - **Code-A-Haunt 3.0 — Coding Blocks (March 2026):** National-level inter-university 24-hour hackathon; Top 15 teams across 30+ universities.

@@ -764,6 +764,49 @@ function App() {
                     </div>
                   ) : (
                     <div className="space-y-6">
+                      {/* PromptWars x MacBease Hackathon */}
+                      <div className="p-8 rounded-3xl border border-white/10 bg-black/40 hover:border-white/20 transition-colors">
+                        <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-6 gap-4">
+                          <div className="flex items-center gap-4">
+                            <div className="w-12 h-12 rounded-full overflow-hidden shrink-0 shadow-lg border border-white/10 bg-white flex items-center justify-center p-1.5">
+                              <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google Logo" className="w-full h-full object-contain" />
+                            </div>
+                            <div>
+                              <h3 className="text-2xl font-display text-white mb-1">PromptWars x MacBease</h3>
+                              <p className="text-muted">Google for Developers & MacBease</p>
+                            </div>
+                          </div>
+                          <span className="text-sm text-muted bg-white/5 px-4 py-2 rounded-full border border-white/10">December 2026</span>
+                        </div>
+                        
+                        <div className="space-y-6">
+                          <div>
+                            <ul className="space-y-2 text-[#d0d0d0] list-disc list-inside text-sm sm:text-base">
+                              <li>Built and deployed a working AI prototype using Google Antigravity during a one-day Build with AI vibe-coding hackathon.</li>
+                              <li>Competed at LPU, Jalandhar in a challenge organized with Google for Developers, Hack2Skill, and MacBease.</li>
+                            </ul>
+                          </div>
+
+                          <div>
+                            <h4 className="text-white font-medium mb-3 flex items-center gap-2">
+                              <i className="fa-solid fa-trophy text-[#ff7e5f]"></i>
+                              Achievement
+                            </h4>
+                            <p className="text-sm sm:text-base text-[#d0d0d0]">Ranked 11 overall across participating teams.</p>
+                          </div>
+
+                          {/* Certificates */}
+                          <div className="flex flex-col sm:flex-row flex-wrap gap-4 pt-2">
+                            <div className="inline-flex items-center justify-between sm:justify-start gap-4 p-2 pr-2 pl-5 rounded-full bg-white/5 border border-white/10 w-full sm:w-auto transition-colors hover:bg-white/10 hover:border-white/20">
+                              <span className="text-sm font-medium text-white/90 whitespace-nowrap">Certificate</span>
+                              <a href="/promptwars-certificate.jpg" target="_blank" rel="noreferrer" className="bg-[#ff7e5f] text-white text-xs px-5 py-2 rounded-full font-bold uppercase tracking-wider hover:bg-[#ff6a4a] hover:-translate-y-[1px] hover:shadow-[0_4px_12px_rgba(255,126,95,0.3)] transition-all shrink-0">
+                                Click Here
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
                       {/* Adobe University Hackathon */}
                       <div className="p-8 rounded-3xl border border-white/10 bg-black/40 hover:border-white/20 transition-colors">
                         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-6 gap-4">
