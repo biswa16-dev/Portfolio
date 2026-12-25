@@ -42,7 +42,7 @@
 - [About](https://biswajitnayak1701.web.app/about): Background, education, and focus areas.
 - [Services](https://biswajitnayak1701.web.app/services): Engineering capabilities and collaboration areas.
 - [Blog](https://biswajitnayak1701.web.app/blog): Technical notes and updates.
-- [Resume (PDF)](https://biswajitnayak1701.web.app/professional%20CV.pdf): Downloadable CV.
+- [Resume (PDF)](https://biswajitnayak1701.web.app/resume.pdf): Downloadable Resume.
 - [Sitemap XML](https://biswajitnayak1701.web.app/sitemap.xml): XML sitemap for search engines.
 
 ## Contact & Profiles

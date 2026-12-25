@@ -46,7 +46,7 @@ This project is structured as a full-stack application.
 📦 portfolio
  ┣ 📂 client         # Frontend React/Vite application
  ┃ ┣ 📂 src          # React components and pages
- ┃ ┣ 📂 public       # Static assets (including CV.pdf)
+ ┃ ┣ 📂 public       # Static assets (including resume.pdf)
  ┃ ┗ 📜 package.json # Frontend dependencies
  ┣ 📂 server         # Backend Node/Express application
  ┃ ┗ 📜 package.json # Backend dependencies
