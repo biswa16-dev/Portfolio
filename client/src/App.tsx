@@ -450,7 +450,7 @@ function App() {
             <div className="grid md:grid-cols-2 gap-12 lg:gap-24">
               <div className="space-y-6 text-lg text-[#d0d0d0] leading-relaxed">
                 <p className="text-[clamp(18px,2vw,22px)] font-serif italic font-light tracking-wide">
-                  I am a full-stack developer focused on building intelligent systems that solve real-world problems-not just demos that look good on GitHub.
+                  I am a AI/ML and full-stack developer focused on building intelligent systems that solve real-world problems-not just demos that look good on GitHub.
                 </p>
                 <p className="text-[clamp(18px,2vw,22px)] font-serif italic font-light tracking-wide">
                   I enjoy working across frontend, backend and AI-driven applications, while continuously learning through real projects, hackathons and open source.
