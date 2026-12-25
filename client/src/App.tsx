@@ -69,7 +69,7 @@ function App() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeRole, setActiveRole] = useState(0);
   const [activeNav, setActiveNav] = useState('Home');
-  const [githubData, setGithubData] = useState<{ repos: number | null; contributions: string }>({ repos: null, contributions: '578' });
+  const [githubData, setGithubData] = useState<{ repos: number | null; contributions: string }>({ repos: null, contributions: '748' });
   const [leetcodeData, setLeetcodeData] = useState({ easy: 0, medium: 0, hard: 0 });
   const [activeProjectFilter, setActiveProjectFilter] = useState('All');
   const [activeExperienceTab, setActiveExperienceTab] = useState<'Professional' | 'Hackathons'>('Professional');
